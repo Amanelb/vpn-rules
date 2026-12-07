@@ -8,9 +8,28 @@ DOMAIN-SUFFIX,claudemcpcontent.com
 DOMAIN-SUFFIX,clau.de
 DOMAIN-SUFFIX,claude.dev
 DOMAIN-SUFFIX,hcaptcha.com
-# Claude Code release-note check; shared GitHub host
+# Claude Code release notes; shared GitHub host
 DOMAIN,raw.githubusercontent.com
-# Anthropic published inbound IP ranges
+# Claude Code plugins and repository checks
+DOMAIN,github.com
+DOMAIN,api.github.com
+DOMAIN,registry.npmjs.org
+DOMAIN,storage.googleapis.com
+DOMAIN,formulae.brew.sh
+# Optional Claude telemetry and web-app analytics
+DOMAIN,http-intake.logs.us5.datadoghq.com
+DOMAIN,browser-intake-us5-datadoghq.com
+DOMAIN-SUFFIX,segment.io
+DOMAIN-SUFFIX,segment.com
+# Optional Artifact fonts and libraries
+DOMAIN,fonts.googleapis.com
+DOMAIN,fonts.gstatic.com
+DOMAIN,cdnjs.cloudflare.com
+DOMAIN,cdn.jsdelivr.net
+DOMAIN,cdn.tailwindcss.com
+DOMAIN,code.jquery.com
+DOMAIN,unpkg.com
+# Anthropic published inbound API ranges
 IP-CIDR,160.79.104.0/23,no-resolve
 IP-CIDR6,2607:6bc0::/48,no-resolve
 # Anthropic AS60808 prefix from the supplied list; not in the published endpoint ranges
